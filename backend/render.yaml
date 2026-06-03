@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: metaads-backend
+    env: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: NODE_ENV
+        value: production
+      # La variable PORT es inyectada automáticamente por Render
+      # Database URL debe ser configurada en el dashboard de Render
